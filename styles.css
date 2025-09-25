@@ -1,0 +1,92 @@
+
+
+
+
+body{
+  background-color: #F4E7E1;
+}
+
+
+h1{
+    font-family: "Story Script",'Libertinus Serif Display';;
+}
+
+.cover{
+  border-radius: 100%;
+}
+
+h2 {
+  font-family: "Libertinus Serif Display", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.lead{
+  font-family: "Libertinus Serif Display", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  color: #521C0D;
+}
+
+table{
+  background-color: #F4E7E1;
+  font-family: "Libertinus Serif Display", sans-serif;
+}
+
+.education{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80px;
+  font-family: "Libertinus Serif Display", sans-serif;
+}
+.card{
+  font-family: "Libertinus Serif Display", sans-serif;
+  color: #521C0D;
+  font-size: large;
+}
+.skills{
+  color: #521C0D;
+  font-family: "Libertinus Serif Display", sans-serif;
+
+}
+
+.skills2{
+  font-family: "Libertinus Serif Display", sans-serif;
+  color: #521C0D;
+
+}
+
+.strength{
+  font-family: "Libertinus Serif Display", sans-serif;
+  color: #521C0D;
+}
+
+.Hobbies{
+  font-family: "Libertinus Serif Display", sans-serif;
+  color: #521C0D;
+}
+.about{
+  font-family: "Libertinus Serif Display", sans-serif;
+  color: #521C0D;
+  font-size: medium;
+}
+.contact{
+  font-family: "Libertinus Serif Display", sans-serif;
+  color: #521C0D;
+  font-size: medium;
+}
+.footer{
+  font-family: "Libertinus Serif Display", sans-serif;
+  color: #521C0D;
+  font-size: large;
+}
+.card-body{
+  background-color: #F4E7E1;
+}
+.list-group-item{
+  font-family: "Libertinus Serif Display", sans-serif;
+  color: #521C0D;
+  font-size: large; 
+  background-color: #F4E7E1;
+}
